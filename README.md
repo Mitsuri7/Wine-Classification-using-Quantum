@@ -33,12 +33,11 @@ This project explores parameterized quantum circuits as binary classifiers on wi
 ```text
 Wine-Classification-using-Quantum/
 ├── Code_Report.ipynb     # Main Jupyter Notebook with preprocessing, QNN training & plots
-├── WineQT.csv            # Wine quality dataset (11 physicochemical features + quality score)
 ├── requirements.txt      # Python & Qiskit dependencies
 └── README.md             # Project documentation
 ```
 
-*(Note: The current notebook loads `sklearn.datasets.load_wine()` directly for the 2-qubit binary classification benchmark, while `WineQT.csv` is included in the repository for extended physicochemical wine quality experiments.)*
+*(Note: The current notebook loads `sklearn.datasets.load_wine()` directly for the 2-qubit binary classification benchmark.)*
 
 ---
 
